@@ -6,6 +6,11 @@ https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex---Master-Design
 
 https://test-civictechindexadmin.herokuapp.com/swagger/
 
+### Organizations
+* The user should be able to add an Organization.
+* The user or the system should associate some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example.
+* These tags should be returned when a user is adding a project/repository.
+
 ### Tag Generator
 This is the feature by which a repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
 In fact, the process to include a repository within the CTI is based on adding CTI standard tags.
