@@ -1,6 +1,7 @@
 This page lists the CTI web pages and their interaction with the back-end (API, Database, Github).
 
-https://drive.google.com/file/d/1nFra7PsgAiN56HO6IwJgYqUH1SaXIUr5/view
+[Database Diagram And Description](https://drive.google.com/file/d/1nFra7PsgAiN56HO6IwJgYqUH1SaXIUr5/view)
+
 
 ***
 
