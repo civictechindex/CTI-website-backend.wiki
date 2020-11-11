@@ -17,4 +17,4 @@ The standard tags can not be removed.
 
 The front-end should suggest the tag when user start to type a custom tags, the system should present a list of existing tags that match what the user is typing.
 
-[Technical Design](../Technical-Design#tag-generator)
+[Technical Design](../wiki/Technical-Design#tag-generator)
