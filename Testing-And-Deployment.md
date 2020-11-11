@@ -1,4 +1,3 @@
-## Testing and Deployment
 It would be great if we can have at least 2 online environments, one for testing/UAT (and another for production).
 
 ### Tag Generator
