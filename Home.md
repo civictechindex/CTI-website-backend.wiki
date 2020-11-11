@@ -1,6 +1,6 @@
 Welcome to the CTI-website-backend wiki!
 
-This Wiki will describe the project requirements, design, technical architecture, integration and build, testing, deployment and runtime architecture.
+This Wiki describes the project requirements, design, technical architecture, integration and build, testing, deployment and runtime architecture.
 
 ***
 
@@ -9,6 +9,8 @@ This Wiki will describe the project requirements, design, technical architecture
 https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex---Master-Design-File---3.8.20?node-id=3227%3A17164
 
 https://test-civictechindexadmin.herokuapp.com/swagger/
+
+Link to data model (ER) diagram 
 
 ***
 
