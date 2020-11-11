@@ -2,9 +2,9 @@ This page lists the CTI web pages and their interaction with the back-end (API, 
 
 [Database Diagram And Description](https://drive.google.com/file/d/1nFra7PsgAiN56HO6IwJgYqUH1SaXIUr5/view)
 
-
 ***
-
+<a href="#tag-generator">Tag Generator</a>
+***
 ## Landing Page
 Main Feature: email sign up
 <br>
@@ -69,6 +69,7 @@ if you are coming from the wizard (tag generator?) page, it is going to remember
 Question:
 privacy polities on place / to define?
 
+<a name="tag-generator"></a>
 ## TAG Generator Wizard Page
 Trigger first part: click find project and you get a valid result, it is going populate the screen and then it is time to start recording by using a API call saving:
 
