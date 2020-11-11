@@ -6,11 +6,11 @@ This Wiki describes the project requirements, design, technical architecture, in
 
 [Requirements](https://github.com/civictechindex/CTI-website-backend/wiki/Requirements)
 
-https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex---Master-Design-File---3.8.20?node-id=3227%3A17164
+[Screenshots - Wireframes (FIGMA)](https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex---Master-Design-File---3.8.20?node-id=3227%3A17164)
 
-https://test-civictechindexadmin.herokuapp.com/swagger/
+[API Swagger](https://test-civictechindexadmin.herokuapp.com/swagger/)
 
-Link to data model (ER) diagram 
+[Database Diagram And Description](https://drive.google.com/file/d/1nFra7PsgAiN56HO6IwJgYqUH1SaXIUr5/view)
 
 ***
 
