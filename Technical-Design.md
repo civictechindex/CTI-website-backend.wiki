@@ -1,0 +1,76 @@
+Landing Page
+Main Feature: email sing up
+Req: ability to people to submit email address to be capture in a table using an API
+
+Home Page
+MVP:
+no back-end required
+
+POST-MVP:
+Main Feature: presenting trending topics about Wizard and Search (#62)
+
+Req: About Search, save words used by people on the DB by using the API and rank them to be presented
+
+About Page
+no back-end required
+
+Radical Collaboration / FAQ Page
+Main: it has a search API which is being written presenting the Q&A, and FAQ DB (WIP as well) and a Form where people can go to put new questions and it will be
+
+In additional it has an API capturing and recording the number of clicks on each question that will be an input for the order to presenting them
+
+image
+http://test-civictechindexadmin.herokuapp.com/swagger/
+
+ To Do #1: Add an API to persist questions.
+ To Do #2: an admin interface is going to be design to answer question and disable/enable questions
+Directory Page
+main : we want to capture/track people activity around the page, like:
+
+what users search for
+what users click on/select
+what searches did not resolve on any results
+TBD
+Questions
+if it is frontend feature, how does the search work ?
+what is Google Analytics role here?
+Organizations Page (brigade
+TBD
+Search Page
+Main Features:
+
+when somebody type a search we need to record it and count the words used to use that in the trending topics calculation/presentation
+
+if they click refine result we are going to track it as well, like:
+
+how they search
+what features of the refining they use more
+Questions
+how we going to track it?
+heat map ?
+Donate Page
+no back-end required
+
+Support Us Page
+no back-end required
+
+Social Media Page
+Main features:
+
+no back-end required
+
+Contains share buttons for different social networks
+
+if you are coming from the wizard page, it is going to remember what repository you are coming from, in order to help sharing, in order to answer to question like : how many people using the wizard the use the sharing page?
+
+Question:
+privacy polities on place / to define?
+TAG Generator Wizard Page
+Trigger first part: click find project and you get a valid result, it is going populate the screen and then it is time to start recording by using a API call saving:
+
+Name of you organization
+URL project
+the existent/current topic tags
+Trigger second part: once user decide to add more tags, and click the button Add these topic tags to the repo , we are going to record the new tags in the database using an API call
+
+ To Do #1: we need to define a process for tags' removal
