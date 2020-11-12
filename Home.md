@@ -18,11 +18,22 @@ This Wiki describes the project requirements, design, technical architecture, in
 <tr><td>1</td><td>Landing</td><td></td><td>Collect user email?</td><td></td></tr>
 <tr><td>2</td><td>Home</td><td></td><td>Retrieve top organizations and topics?</td><td></td></tr>
 <tr><td>3</td><td>About</td><td></td><td>None?</td><td></td></tr>
-<tr><td>4</td><td>FAQ</td><td></td><td>Retrieve FAQs, search FAQs, submit FAQ?</td><td></td></tr>
-<tr><td>5</td><td>Index Contributor Landing</td><td>Organizations?</td><td>Retrieve Organizations</td><td></td></tr>
-<tr><td>6</td><td>Index Contributor Detail</td><td>Organization?</td><td>Retrieve an Organization with its projects?</td><td></td></tr>
-<tr><td>7</td><td>Search</td><td>Projects, Organizations too?</td><td></td><td></td></tr>
-<tr><td>8</td><td>Tag Generator</td><td>This feature is various pages</td><td>Retrieve tags, add tags, delete tags?</td><td></td></tr>
+<tr>
+<td>4</td><td>FAQ</td><td></td><td>Retrieve FAQs, search FAQs, submit FAQ?</td>
+<td>GET api/faqs<br>GET api/faqs/$id<br>PATCH api/faqs/$id<br>PUT api/faqs/$question</td>
+</tr>
+<tr>
+<td>5</td><td>Index Contributor Landing</td><td>Organizations?</td><td>Retrieve Organizations</td>
+<td>GET api/organizations</td>
+</tr>
+<tr>
+<td>6</td><td>Index Contributor Detail</td><td>Organization?</td><td>Retrieve an Organization with its projects?</td>
+<td>GET api/organizations/$id</td>
+</tr>
+<tr>
+<td>7</td><td>Search</td><td>Projects, Organizations too?</td><td></td><td></td></tr>
+<tr>
+<td>8</td><td>Tag Generator</td><td>This feature is various pages</td><td>Retrieve tags, add tags, delete tags?</td><td></td></tr>
 </table>
 
 ***
