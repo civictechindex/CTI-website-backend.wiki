@@ -1,8 +1,9 @@
-### Organizations
-* The user should be able to add an Organization.
-* The user or the system should associate some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example.
-* These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization).
+### Organizations / Contributors / Directory
+* The user should be able to add an Organization
+* The user or the system should associate some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
+* These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization)
 * It would be nice to show how many projects (and in which status) the Organization has
+* The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
 
 ### Tag Generator
 This is the feature by which a repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
@@ -40,10 +41,11 @@ https://api.github.com/search/labels?repository_id=64778136&q=bug+defect+enhance
 
 More sophisticated Github queries are available
 
-### Radical Collaboration
+### Radical Collaboration (Support Us?)
 This is a set of pages
-* #### How tyo do it
-* #### Donate - back-end link to a donations platform?
+* #### How to do it - I don't see a screenshot
+* #### Donate - back-end link to a donations platform? "Simply" link to CfA donations page?
 * #### Share CTI - Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
-* #### Volunteer with us - Is it more than providing email? Where does it go?
+<br> It is a page with various widgets to post about CTI
+* #### Volunteer with us - Is it more than providing email? Where does it go? Link to a form? Which fields in the form? Save in database? What we'll do with people that send the form?
 * #### FAQ
