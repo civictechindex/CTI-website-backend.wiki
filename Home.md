@@ -14,15 +14,15 @@ This Wiki describes the project requirements, design, technical architecture, in
 ### Inventory
 
 <table>
-<tr><th>#</th><th>Page/Feature</th><th>Notes</th></tr>
-<tr><td>1</td><td>Landing</td><td></td></tr>
-<tr><td>2</td><td>Home</td><td></td></tr>
-<tr><td>3</td><td>About</td><td></td></tr>
-<tr><td>4</td><td>FAQ</td><td></td></tr>
-<tr><td>5</td><td>Index Contributor Landing</td><td>Organizations?</td></tr>
-<tr><td>6</td><td>Index Contributor Detail</td><td>Organization?</td></tr>
-<tr><td>7</td><td>Search</td><td>Projects, Organizations too?</tr>
-<tr><td>8</td><td>Tag Generator</td><td>This feature is various pages</td></tr>
+<tr><th>#</th><th>Page/Feature</th><th>Notes</th><th>Back-End</th></tr>
+<tr><td>1</td><td>Landing</td><td></td><td>Collect user email?</th></tr>
+<tr><td>2</td><td>Home</td><td></td><td>Retrieve top organizations and topics?</td></tr>
+<tr><td>3</td><td>About</td><td></td><td>None?</td></tr>
+<tr><td>4</td><td>FAQ</td><td></td><td>Retrieve FAQs, search FAQs, submit FAQ?</td></tr>
+<tr><td>5</td><td>Index Contributor Landing</td><td>Organizations?</td><td>Retrieve Organizations</td></tr>
+<tr><td>6</td><td>Index Contributor Detail</td><td>Organization?</td><td>Retrieve an Organization with its projects?</td></tr>
+<tr><td>7</td><td>Search</td><td>Projects, Organizations too?</td><td></td></tr>
+<tr><td>8</td><td>Tag Generator</td><td>This feature is various pages</td><td>Retrieve tags, add tags, delete tags?</tr>
 </table>
 
 ***
@@ -35,9 +35,9 @@ This Wiki describes the project requirements, design, technical architecture, in
 
 ***
 
-[Testing](https://github.com/civictechindex/CTI-website-backend/wiki/Testing-And-Deployment)
+[Testing](https://github.com/civictechindex/CTI-website-backend/wiki/Testing)
 
 ***
 
-[Deployment](https://github.com/civictechindex/CTI-website-backend/wiki/Testing-And-Deployment)
+[Deployment](https://github.com/civictechindex/CTI-website-backend/wiki/Deployment)
 
