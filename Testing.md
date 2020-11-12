@@ -1,5 +1,9 @@
 It would be great if we can have at least 2 online environments, one for testing/UAT (and another for production).
 
+This page will also explain and provide link to unit test suites (Cypress for UI, Postman for API?) and the results of running them within the CI/CD pipeline.
+
+***
+
 ### Tag Generator
 I think I'm seeing a some problems in the tag generator page http://civictechindex.org/tag-generator 
 * Once I select an organization and found a project the page shows "These are your repository’s current topic tags:" but, if there are no tags, it would be better to display "There are currently not tags in your repository." 
