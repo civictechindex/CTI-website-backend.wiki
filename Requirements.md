@@ -15,7 +15,7 @@ The user can then add additional tags that signify the purpose of the project or
 
 The standard tags can not be removed. 
 
-The front-end should suggest the tag when user start to type a custom tags, the system should present a list of existing tags that match what the user is typing.
+The front-end should suggest the tag when a user starts to type a custom tag, the system should present a list of existing tags that match what the user is typing.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
