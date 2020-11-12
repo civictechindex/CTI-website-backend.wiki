@@ -18,3 +18,19 @@ The standard tags can not be removed.
 The front-end should suggest the tag when user start to type a custom tags, the system should present a list of existing tags that match what the user is typing.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
+
+### FAQ
+Upon landing on this page, the user sees the most common FAQs (if the back-end is recording the most popular/searched FAQs, otherwise 5 top FAQs that we decide).
+<br>
+The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
+<br>
+If there no answer can be found in the database, the user can "submit" his/her question. The question will be saved in the database, the user will receive a message saying to check back in a few days.
+The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
+
+### Radical Collaboration
+This is a set of pages
+#### How tyo do it
+#### Donate - back-end link to a donations platform?
+#### Share CTI - Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
+#### Volunteer with us - Is it more than providing email? Where does it go?
+#### FAQ
