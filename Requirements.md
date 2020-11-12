@@ -29,8 +29,8 @@ The CTI administrator will be able to see all the unanswered questions and type 
 
 ### Radical Collaboration
 This is a set of pages
-#### How tyo do it
-#### Donate - back-end link to a donations platform?
-#### Share CTI - Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
-#### Volunteer with us - Is it more than providing email? Where does it go?
-#### FAQ
+* #### How tyo do it
+* #### Donate - back-end link to a donations platform?
+* #### Share CTI - Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
+* #### Volunteer with us - Is it more than providing email? Where does it go?
+* #### FAQ
