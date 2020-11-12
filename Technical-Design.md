@@ -1,5 +1,7 @@
 This page lists the CTI web pages and their interaction with the back-end (API, Database, Github).
 
+As of 11/11/2020 this is a copy/paste from [Issue 118](https://github.com/civictechindex/CTI-website-frontend/issues/118)
+
 [Database Diagram And Description](https://drive.google.com/file/d/1nFra7PsgAiN56HO6IwJgYqUH1SaXIUr5/view)
 
 ***
