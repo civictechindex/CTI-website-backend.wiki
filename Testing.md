@@ -1,4 +1,6 @@
 It would be great if we can have at least 2 online environments, one for testing/UAT (and another for production).
+<br>
+It seems that the staging location should be https://cti-dev.herokuapp.com/
 
 This page will also explain and provide link to unit test suites (Cypress for UI, Postman for API?) and the results of running them within the CI/CD pipeline.
 
