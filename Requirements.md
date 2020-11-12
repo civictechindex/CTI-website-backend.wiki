@@ -2,6 +2,7 @@
 * The user should be able to add an Organization.
 * The user or the system should associate some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example.
 * These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization).
+* It would be nice to show how many projects (and in which status) the Organization has
 
 ### Tag Generator
 This is the feature by which a repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
@@ -26,6 +27,18 @@ The user can search in the FAQs in the database (how does the DB search works if
 <br>
 If there no answer can be found in the database, the user can "submit" his/her question. The question will be saved in the database, the user will receive a message saying to check back in a few days.
 The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
+
+### Search (Projects?)
+Search in Github or our database?
+Github has various API like
+<br>
+https://api.github.com/search/repositories?q=tetris+language:assembly&sort=stars&order=desc
+<br>
+https://api.github.com/search/repositories?q=topic:ruby+topic:rails 
+<br>
+https://api.github.com/search/labels?repository_id=64778136&q=bug+defect+enhancement
+
+More sophisticated Github queries are available
 
 ### Radical Collaboration
 This is a set of pages
