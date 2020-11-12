@@ -53,6 +53,9 @@ Questions
 how we going to track it?
 heat map ?
 
+Gio: isn't this "Search Projects"? Should we search for something more (Organizations at least)?
+Does it search in GH?
+
 ## Donate Page
 no back-end required - strange, it would need to go somewhere, doesn't it?
 
