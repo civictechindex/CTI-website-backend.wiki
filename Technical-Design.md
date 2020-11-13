@@ -41,6 +41,9 @@ if it is frontend feature, how does the search work ?
 what is Google Analytics role here?
 
 ## Organizations Page
+Is it the same of Organizations?
+<br>
+Invoke organizations API?
 
 ## Search Page
 Main Features: When somebody type a search we need to record it and count the words used to use that in the trending topics calculation/presentation
