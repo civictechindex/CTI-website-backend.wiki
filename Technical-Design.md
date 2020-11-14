@@ -7,6 +7,22 @@ As of 11/11/2020 this is a copy/paste from [Issue 118](https://github.com/civict
 ***
 <a href="#tag-generator">Tag Generator</a>
 ***
+Interaction with Github:
+<br>
+A good part of the information that we want to display in CTI and that we want to save via CTI is stored in Github (GH).
+Most of the "Project" datapoints are in GT, for example its name, creation time, update time, description, watch count, star county, open issues, good first issues.
+Tags are also saved and retrieved to and from GH.
+<br>
+GH has API to retrieve and save most of this data in a repository.
+<br>
+To save data in GH the user needs to authenticate and be a repository contributor.
+<br>
+To retrieve data from GH there is no need to authenticate...?
+<br>
+Unauthenticated clients can make 60 requests per hour, to get more a user needs to authenticate.
+The API seems to have a limit of 5,000 per our.
+
+***
 ## Landing Page
 Main Feature: email sign up
 <br>
