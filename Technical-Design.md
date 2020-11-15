@@ -22,6 +22,16 @@ To retrieve data from GH there is no need to authenticate...?
 Unauthenticated clients can make 60 requests per hour, to get more a user needs to authenticate.
 The API seems to have a limit of 5,000 per our.
 
+api.github.com/repos/civictechindex/CTI-website-frontend gives us stargazers_count, watchers_count, open_issues_count
+
+api.github.com/orgs/hackforla gives me how many repos hackforla has
+
+With proper header (Accept: application/vnd.github.mercy-preview+json) api.github.com/repos/giosce/hello-world/topics gives me the repository topics
+
+https://developer.github.com/v3/search/
+<br>
+The Search API has a custom rate limit. For requests using Basic Authentication, OAuth, or client ID and secret, you can make up to 30 requests per minute (1,800 per hour). For unauthenticated requests, the rate limit allows you to make up to 10 requests per minute.
+
 ***
 ## Landing Page
 Main Feature: email sign up
