@@ -1,3 +1,7 @@
+These requirements are still been discussed.
+
+We can divide the requirements in MVP and Post-MVP or other priority approach.
+
 ### Organizations / Contributors / Directory
 * The user should be able to add an Organization
 * The user or the system should associates some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
@@ -38,6 +42,13 @@ The CTI administrator will be able to see all the unanswered questions and type 
 ### Search (Projects?)
 
 Search in Github or our database?
+In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
+
+The system will return the list of projects that match at least on search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of project should be sorted by ...
+
+The user can further refine the result...
+
+
 Github has various API like
 <br>
 https://api.github.com/search/repositories?q=tetris+language:assembly&sort=stars&order=desc
