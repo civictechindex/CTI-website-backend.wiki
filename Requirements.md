@@ -1,12 +1,12 @@
 ### Organizations / Contributors / Directory
 * The user should be able to add an Organization
-* The user or the system should associate some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
+* The user or the system should associates some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
 * These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization)
 * It would be nice to show how many projects (and in which status) the Organization has
 * The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
 
 ### Tag Generator
-This is the feature by which a repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
+This is the feature by which a github repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
 In fact, the process to include a repository within the CTI is based on adding CTI standard tags.
 
 The Tag Generator adds automatically the standard tags:
@@ -17,19 +17,26 @@ The user can then add additional tags that signify the purpose of the project or
 
 The standard tags can not be removed. 
 
-The front-end should suggest the tag when a user starts to type a custom tag, the system should present a list of existing tags that match what the user is typing.
+The front-end should suggest the tag when a user starts to type a custom tag. The system should present a list of existing tags that match what the user is typing, for example as the user types in food, the system should display food-insecurity, food-pantry, food-bank, collect-food, etc.
+
+The system should encourage the user to reuse an existing tag rather than create a new one.
+
+When the user clicks "Submit" the system saves the tags in (github or database?)
+
+The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
 ### FAQ
-Upon landing on this page, the user sees the most common FAQs (if the back-end is recording the most popular/searched FAQs, otherwise 5 top FAQs that we decide).
+Upon landing on this page, the user sees the 5 most common FAQs.
 <br>
 The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
 <br>
-If there no answer can be found in the database, the user can "submit" his/her question. The question will be saved in the database, the user will receive a message saying to check back in a few days.
+If no answer can be found in the database, the user can "submit" his/her question. The question will be saved in the database, the user will receive a message saying to check back in a few days.
 The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
 
 ### Search (Projects?)
+
 Search in Github or our database?
 Github has various API like
 <br>
