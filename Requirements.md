@@ -34,32 +34,27 @@ The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
+<a name=faq>
 ### FAQ
-Upon landing on this page, the user sees the 5 most common FAQs.
-<br>
-The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
-<br>
-The system records the FAQ searches and "clicks", it keeps a counter of the term searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
-<br>
-How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
+1. Upon landing on this page, the user sees the 5 most common FAQs.
+2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
+3. The system records the FAQ searches and "clicks", it keeps a counter of the term searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
+> How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
 
-If no answer can be found in the database, the user can "submit" his/her question (is that what the button "Contact us" does?). The question will be saved in the database, the user will receive a message saying to check back in a few days.
-The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
+4. If no answer can be found in the database, the user can "submit" his/her question (is that what the button "Contact us" does?). The question will be saved in the database, the user will receive a message saying to check back in a few days.
+5. The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
 
 ### Search (Projects?)
 
 Search in Github or our database?
-In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
 
-The system will return the list of projects that match at least on search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of project should be sorted by ...
+1. In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
+2. The system will return the list of projects that match at least on search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of project should be sorted by ...
+3. The user can further refine the result by programming language, affiliation (organization), number of open issues, last update timespan, location.
+> The list of checkboxes to check (to refine the result) doesn't depend on the list of retrieved projects (it's kind of static). <br>
+> The refining of the result is performed in the front-end (or back-end?)
 
-The user can further refine the result by programming language, affiliation (organization), number of open issues, last update timespan, location.
-<br>
-The list of checkboxes to check (to refine the result) doesn't depend on the list of retrieved projects (it's kind of static).
-<br>
-The refining of the result is performed in the front-end (or back-end?)
-
-Clicking on the project URL (or icon or square) should open the project git repository page.
+4. Clicking on the project URL (or icon or square) should open the project git repository page.
 
 Github has various API like
 <br>
@@ -73,9 +68,9 @@ More sophisticated Github queries are available
 
 ### Radical Collaboration (Support Us?)
 This is a set of pages
-* #### How to do it - I don't see a screenshot
-* #### Donate - back-end link to a donations platform? "Simply" link to CfA donations page?
-* #### Share CTI - Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
+* <b>How to do it:</b> I don't see a screenshot
+* <b>Donate:</b> Back-end link to a donations platform? Link to CfA donations page?
+* <b>Share CTI:</b> Does it need a page? Or just the social media icons? How does it (back-end) work when clicking on an icon?
 <br> It is a page with various widgets to post about CTI
-* #### Volunteer with us - Is it more than providing email? Where does it go? Link to a form? Which fields in the form? Save in database? What we'll do with people that send the form?
-* #### FAQ
+* <b>Volunteer with us:</b> Link to a form, which fields in the form, where does the form go? Plus link to a project team page (not github?)
+* <b>FAQ:</b> <a href=#faq>faq</a>
