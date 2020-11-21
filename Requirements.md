@@ -8,6 +8,9 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 * These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization)
 * It would be nice to show how many projects (and in which status) the Organization has
 * The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
+* From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
+* Clicking on an organization should show more details about the organization and the civictech projects belonging to this organization
+* A project can belong to more than one organization
 
 ### Tag Generator
 This is the feature by which a github repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
@@ -36,7 +39,11 @@ Upon landing on this page, the user sees the 5 most common FAQs.
 <br>
 The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
 <br>
-If no answer can be found in the database, the user can "submit" his/her question. The question will be saved in the database, the user will receive a message saying to check back in a few days.
+The system records the FAQ searches and "clicks", it keeps a counter of the term searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
+<br>
+How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
+
+If no answer can be found in the database, the user can "submit" his/her question (is that what the button "Contact us" does?). The question will be saved in the database, the user will receive a message saying to check back in a few days.
 The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
 
 ### Search (Projects?)
@@ -46,8 +53,13 @@ In the search box the user can type anything they want to search by. From locati
 
 The system will return the list of projects that match at least on search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of project should be sorted by ...
 
-The user can further refine the result...
+The user can further refine the result by programming language, affiliation (organization), number of open issues, last update timespan, location.
+<br>
+The list of checkboxes to check (to refine the result) doesn't depend on the list of retrieved projects (it's kind of static).
+<br>
+The refining of the result is performed in the front-end (or back-end?)
 
+Clicking on the project URL (or icon or square) should open the project git repository page.
 
 Github has various API like
 <br>
