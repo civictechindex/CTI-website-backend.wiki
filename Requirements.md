@@ -34,7 +34,7 @@ The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
-<a name=faq>
+<id=faq>
 ### FAQ
 1. Upon landing on this page, the user sees the 5 most common FAQs.
 2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
