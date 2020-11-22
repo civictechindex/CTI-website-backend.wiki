@@ -2,6 +2,9 @@ These requirements are still been discussed.
 
 We can divide the requirements in MVP and Post-MVP or other priority approach.
 
+### Trending Topics (Home Page)
+Are these the most common topics across CTI projects or the most common terms people search for?
+
 ### Organizations / Contributors / Directory
 * The user should be able to add an Organization
 * The user or the system should associates some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
@@ -34,7 +37,7 @@ The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
-<id=faq>
+<a name=faq></a>
 ### FAQ
 1. Upon landing on this page, the user sees the 5 most common FAQs.
 2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
