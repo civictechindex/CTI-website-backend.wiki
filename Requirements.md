@@ -12,12 +12,12 @@ Are these the most common topics across CTI projects or the most common terms pe
 * It would be nice to show how many projects (and in which status) the Organization has
 * The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
 * From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
-* Clicking on an organization should show more details about the organization and the civictech projects belonging to this organization
+* Clicking on an organization should show more details about the organization and the civictech projects (summary?) belonging to this organization sort by ...
 * A project can belong to more than one organization
 
 ### Tag Generator
-This is the feature by which a github repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with custom or standard tags.
-In fact, the process to include a repository within the CTI is based on adding CTI standard tags.
+This is the feature by which a github repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with standard and custom tags.
+In fact, the process to include a repository within the CTI is based on adding CTI standard tags (civictechindex tag will be the topmost criteria to retrieve CTI projects).
 
 The Tag Generator adds automatically the standard tags:
 * If the repository belongs to a known organization (and the user enters it) the Tag Generator adds tags like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
@@ -31,7 +31,7 @@ The front-end should suggest the tag when a user starts to type a custom tag. Th
 
 The system should encourage the user to reuse an existing tag rather than create a new one.
 
-When the user clicks "Submit" the system saves the tags in (github or database?)
+When the user clicks "Submit" the system saves the tags in (github or database?). Can the user enter anything else?
 
 The user should be able to modify or delete the custom tags later on.
 
@@ -40,19 +40,19 @@ The user should be able to modify or delete the custom tags later on.
 <a name=faq></a>
 ### FAQ
 1. Upon landing on this page, the user sees the 5 most common FAQs.
-2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have return-while-typing?
-3. The system records the FAQ searches and "clicks", it keeps a counter of the term searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
-> How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
+2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have typeahead?
+3. The system records the FAQ searches and "clicks", it keeps a counter of the terms searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
+> How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and the counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
 
 4. If no answer can be found in the database, the user can "submit" his/her question (is that what the button "Contact us" does?). The question will be saved in the database, the user will receive a message saying to check back in a few days.
 5. The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
 
-### Search (Projects?)
+### Search Projects
 
 Search in Github or our database?
 
 1. In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
-2. The system will return the list of projects that match at least on search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of project should be sorted by ...
+2. The system will return the list of projects that match at least one search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of projects should be sorted by ...
 3. The user can further refine the result by programming language, affiliation (organization), number of open issues, last update timespan, location.
 > The list of checkboxes to check (to refine the result) doesn't depend on the list of retrieved projects (it's kind of static). <br>
 > The refining of the result is performed in the front-end (or back-end?)
