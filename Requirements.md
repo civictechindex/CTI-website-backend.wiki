@@ -2,7 +2,13 @@ These requirements are still been discussed.
 
 We can divide the requirements in MVP and Post-MVP or other priority approach.
 
-### Trending Topics (Home Page)
+### Home Page
+<b>See how the civic tech index is used by:</b>
+<br>
+Are these the x largest (by number of projects) organizations in CTI?
+
+<b>Trending Topics</b>
+<br>
 Are these the most common topics across CTI projects or the most common terms people search for?
 
 ### Organizations / Contributors / Directory
