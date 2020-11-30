@@ -2,24 +2,51 @@ These requirements are still been discussed.
 
 We can divide the requirements in MVP and Post-MVP or other priority approach.
 
+### Landing Page
+* This is temporary until the site is live
+* A user can enter their email and send it to the api/subscribe endpoint (page comes back with success or error message [including "already subscribed"])
+* The "want to join the CTI" button goes to https://www.hackforla.org/projects/civic-tech-index
+* Social media icons go to the "social media" page
+
 ### Home Page
+<b>Learn Mode</b> goes to the "About" page
+<b>
 <b>See how the civic tech index is used by:</b>
 <br>
-Are these the x largest (by number of projects) organizations in CTI?
+Only UI Are these the x largest (by number of projects) organizations in CTI?
 
 <b>Trending Topics</b>
 <br>
 Are these the most common topics across CTI projects or the most common terms people search for?
+Let's say "The most popular searches"
+
+For MVP manually created. Post MVP, we'll need an API to return the items (searches or topics).
+
+### About
+* Shows a video with an overview of CTI tools
+* Goes to Tag Generator
 
 ### Organizations / Contributors / Directory
-* The user should be able to add an Organization
+* On landing, the UI calls the "organizations" API which returns all the Organizations in three (parent/children) and sorted alphabetically
+
+* The user should be able to add an Organization. Button goes to an FAQ that explains how to add an Organization (call API organizations/{id}. Ideally (post MVP), store in DB with a "review" flag and create a CTI Github issue for CTI team to review and approve (MVP is a Google form). Until the Organization is stored/approved users won't find the projects (even if cti tagged via Contributor page, but the user will find the projects via "Search Projects"
+
 * The user or the system should associates some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
 * These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization)
 * It would be nice to show how many projects (and in which status) the Organization has
 * The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
 * From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
-* Clicking on an organization should show more details about the organization and the civictech projects (summary?) belonging to this organization sort by ...
+* Clicking on an organization should go to the link provided by the organization. and it shows the civictech projects (summary?) belonging to this organization sort by ...
 * A project can belong to more than one organization
+
+Organization table should have a field for topic_tag (the open-okland vs openokland, the value that the organization uses in its github repository)
+
+and below, github search all repositories that have the topic_tag (openokland) 
+
+On page load, query all repositories using the topic_tag that matches the organization_name (openokland, from our DB)
+
+List below will have also some of the same projects of list above. List above are repositories tagged openokalnd but in giosce's github.
+
 
 ### Tag Generator
 This is the feature by which a github repository admin or contributor can add a repository (project) to the Civic Tech Index (CTI) with standard and custom tags.
@@ -45,8 +72,11 @@ The user should be able to modify or delete the custom tags later on.
 
 <a name=faq></a>
 ### FAQ
-1. Upon landing on this page, the user sees the 5 most common FAQs.
-2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have typeahead?
+1. Upon landing on this page, the user sees the 5 most common answers (and their questions).
+2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have typeahead? (post MVP maybe)
+When the user expands/click on one of the FAQ returned, the API increment_counter is called
+
+
 3. The system records the FAQ searches and "clicks", it keeps a counter of the terms searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
 > How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and the counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
 
