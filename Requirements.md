@@ -13,7 +13,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
 * For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributors))
-* <b>View More Contributors"</b> goes to Contributors
+* <b>View More Contributors"</b> goes to [Contributors](#contributors)
 * <b>Trending Topics</b>
 For MVP, the list is manually created in the UI. 
 Post MVP, we'll need an API to return the items (the most popular searches [or topics?])
@@ -21,6 +21,16 @@ Post MVP, we'll need an API to return the items (the most popular searches [or t
 ### About
 * Shows a video with an overview of CTI tools
 * <b>Tag Your Project</b> goes to Tag Generator
+
+<a name=faq></a>
+### FAQ
+* Upon landing on this page, the user sees the 5 most common (accessed) answers (and their questions). The UI invokes the API/faqs
+* The user can search in the FAQs in the database (typeahead is not part of MVP). The UI invokes the API/faqs/search (endpoint to confirm)
+* Question: How does the DB search works if the user submit more than one word?
+* When the user expands/clicks on one of the FAQ returned, the API/faqs/{id}/increment_counter is called and the counter for the specific faq is increased in the database. This is how the system determines the most common faqs.
+* Question: What if the search doesn't return any answer? It could be a popular "search" too
+* <b>Contact Us</b> will display a Google form (fields?) for the user to submit their question.
+* Question: What happens when the user submits the form?
 
 <a name=contributors></a>
 ### Contributors / Organizations / Directory
@@ -67,21 +77,7 @@ The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
-<a name=faq></a>
-### FAQ
-1. Upon landing on this page, the user sees the 5 most common answers (and their questions).
-2. The user can search in the FAQs in the database (how does the DB search works if the user submit more than one word?). Should we have typeahead? (post MVP maybe)
-When the user expands/click on one of the FAQ returned, the API increment_counter is called
-
-
-3. The system records the FAQ searches and "clicks", it keeps a counter of the terms searched and the FAQs clicked. This will assign a "popularity" weigh to the FAQs.
-> How is this counting feature different whether the user types "add a project" versus clicks "how to add a project to CTI"? In this case I guess the system should return "how to add a project to CTI" when the user searches "add a project" and the counter should go up for "how to add a project to CTI" instead of recording "add a project" FAQ search.
-
-4. If no answer can be found in the database, the user can "submit" his/her question (is that what the button "Contact us" does?). The question will be saved in the database, the user will receive a message saying to check back in a few days.
-5. The CTI administrator will be able to see all the unanswered questions and type in an answer (which could refer to another FAQ).
-
 ### Search Projects
-
 Search in Github or our database?
 
 1. In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
