@@ -37,7 +37,7 @@ Post MVP, we'll need an API to return the items (the most popular searches [or t
 * Upon landing on this page, the UI calls the API/organizations which returns all the Organizations in as a tree (parent/children) and sorted alphabetically (within each level of the tree).
 * The UI Search box filters the data within the UI
 * Clicking on an unaffiliated contributor will go to the Organization external page
-* Clicking on an affiliated child (leaf of the tree) contributor will go to the "Individual Contributor" CTI page (
+* Clicking on an affiliated child (leaf of the tree) contributor will go to the [Individual Contributor](contributor) CTI page (
 * If a user wants to add an Organization 
   * For MVP the process is:
   * A Modal window will ask: Have you used the wizard to add "civictechindex" topic tag and relevant tags to all of your projects? 
@@ -48,17 +48,17 @@ Post MVP, we'll need an API to return the items (the most popular searches [or t
 
 * The Organization table should have a field for topic_tag (the open-okland vs openokland, the value that the organization uses in its github repository)
 
-*** Individual Contributor
+<a name=contributor></a>
+### Individual Contributor / Organization
 * From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
-* Clicking on an organization should go to the link provided by the organization. and it shows the civictech projects (summary?) belonging to this organization sort by ...
-* A project can belong to more than one organization
+* Upon landing on the page, the UI queries Github to retrieve all the repositories using the topic tag that matches the organization name
+* If arriving from [Contributors](#contributors) page, the UI stores the parent and grandparent of the organization. Otherwise, the UI will query the CTI database for this information 
+* Clicking the links (provided when creating an Organization in CTI database) will open the respective external pages (home or github typically).
+* The right side box will show all the repositories not in the organization Github page but that use the organization topic tag (the "name"?)
+  * Clicking one of these URL will open the specified repository
+* All the Organization Github projects (loaded upon landing on the page) will be shown in the page (with pagination if necessary) with the detailed information (number of issues, project description, URL, topics etc.)
+* Can a project belong to more than one organization?
 
-
-and below, github search all repositories that have the topic_tag (openokland) 
-
-On page load, query all repositories using the topic_tag that matches the organization_name (openokland, from our DB)
-
-List below will have also some of the same projects of list above. List above are repositories tagged openokalnd but in giosce's github.
 
 <a name=tag-generator></a>
 ### Tag Generator
