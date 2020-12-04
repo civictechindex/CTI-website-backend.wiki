@@ -4,7 +4,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 
 ### Landing Page
 * This is temporary until the site is live
-* A user can enter their email and send it to the API/subscribe endpoint 
+* A user can enter their email and send it to the <API/subscribe> endpoint 
 * Page comes back with success or error message (including "wrong format" and "already subscribed")
 * The "want to join the CTI" button goes to https://www.hackforla.org/projects/civic-tech-index
 * Social media icons go to the "social media" page
@@ -12,32 +12,32 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 ### Home Page
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
-* For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributors))
+* For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributor))
 * <b>View More Contributors"</b> goes to [Contributors](#contributors)
 * <b>Trending Topics</b>
 For MVP, the list is manually created in the UI. 
-Post MVP, we'll need an API to return the items (the most popular searches [or topics?])
+Post MVP, we'll need an <API> to return the items (the most popular searches [or topics?])
 
 ### About
 * Shows a video with an overview of CTI tools
-* <b>Tag Your Project</b> goes to Tag Generator
+* <b>Tag Your Project</b> goes to [Tag Generator](#tag-generator)
 
 <a name=faq></a>
 ### FAQ
-* Upon landing on this page, the user sees the 5 most common (accessed) answers (and their questions). The UI invokes the API/faqs
-* The user can search in the FAQs in the database (typeahead is not part of MVP). The UI invokes the API/faqs/search (endpoint to confirm)
+* Upon landing on this page, the user sees the 5 most common (accessed) answers (and their questions). The UI invokes the <API/faqs>
+* The user can search in the FAQs in the database (typeahead is not part of MVP). The UI invokes the <API/faqs/search> (endpoint to confirm)
 * Question: How does the DB search works if the user submit more than one word?
-* When the user expands/clicks on one of the FAQ returned, the API/faqs/{id}/increment_counter is called and the counter for the specific faq is increased in the database. This is how the system determines the most common faqs.
+* When the user expands/clicks on one of the FAQ returned, the <API/faqs/{id}/increment_counter> is called and the counter for the specific faq is increased in the database. This is how the system determines the most common faqs.
 * Question: What if the search doesn't return any answer? It could be a popular "search" too
 * <b>Contact Us</b> will display a Google form (fields?) for the user to submit their question.
 * Question: What happens when the user submits the form?
 
 <a name=contributors></a>
 ### Contributors / Organizations / Directory
-* Upon landing on this page, the UI calls the API/organizations which returns all the Organizations in as a tree (parent/children) and sorted alphabetically (within each level of the tree).
+* Upon landing on this page, the UI calls the <API/organizations> which returns all the Organizations in as a tree (parent/children) and sorted alphabetically (within each level of the tree).
 * The UI Search box filters the data within the UI
 * Clicking on an unaffiliated contributor will go to the Organization external page
-* Clicking on an affiliated child (leaf of the tree) contributor will go to the [Individual Contributor](contributor) CTI page (
+* Clicking on an affiliated child (leaf of the tree) contributor will go to the [Individual Contributor](#contributor) CTI page (
 * If a user wants to add an Organization 
   * For MVP the process is:
   * A Modal window will ask: Have you used the wizard to add "civictechindex" topic tag and relevant tags to all of your projects? 
@@ -52,7 +52,7 @@ Post MVP, we'll need an API to return the items (the most popular searches [or t
 ### Individual Contributor / Organization
 * From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
 * Upon landing on the page, the UI queries Github to retrieve all the repositories using the topic tag that matches the organization name
-* If arriving from [Contributors](#contributors) page, the UI stores the parent and grandparent of the organization. Otherwise, the UI will query the CTI database for this information 
+* If arriving from [Contributors](#contributors) page, the UI stores the parent and grandparent of the organization. Otherwise, the UI will invoke the <API/organizations/{name}> to retrieve this information from the CTI database 
 * Clicking the links (provided when creating an Organization in CTI database) will open the respective external pages (home or github typically).
 * The right side box will show all the repositories not in the organization Github page but that use the organization topic tag (the "name"?)
   * Clicking one of these URL will open the specified repository
