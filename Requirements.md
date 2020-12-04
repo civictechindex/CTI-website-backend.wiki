@@ -34,19 +34,25 @@ Post MVP, we'll need an API to return the items (the most popular searches [or t
 
 <a name=contributors></a>
 ### Contributors / Organizations / Directory
-* On landing, the UI calls the "organizations" API which returns all the Organizations in three (parent/children) and sorted alphabetically
+* Upon landing on this page, the UI calls the API/organizations which returns all the Organizations in as a tree (parent/children) and sorted alphabetically (within each level of the tree).
+* The UI Search box filters the data within the UI
+* Clicking on an unaffiliated contributor will go to the Organization external page
+* Clicking on an affiliated child (leaf of the tree) contributor will go to the "Individual Contributor" CTI page (
+* If a user wants to add an Organization 
+  * For MVP the process is:
+  * A Modal window will ask: Have you used the wizard to add "civictechindex" topic tag and relevant tags to all of your projects? 
+    * No => Takes user to the [Tag Generator](#tag-generator) wizard to add tags required by CTI
+    * Yes => Goes to a Google form to submit the Organization information to civictechindex@gmail.com
+    * CTI staff will review and approve (via github issue) to enter the new Organization in the CTI database organization table
+  * Post MVP, there will be a page with a form to submit the Organization information and trigger the CTI staff review (the new Organization can be saved in the database but with a "not-active" flag)
 
-* The user should be able to add an Organization. Button goes to an FAQ that explains how to add an Organization (call API organizations/{id}. Ideally (post MVP), store in DB with a "review" flag and create a CTI Github issue for CTI team to review and approve (MVP is a Google form). Until the Organization is stored/approved users won't find the projects (even if cti tagged via Contributor page, but the user will find the projects via "Search Projects"
+* The Organization table should have a field for topic_tag (the open-okland vs openokland, the value that the organization uses in its github repository)
 
-* The user or the system should associates some tags to the organization like "civictechindex", "codeforall", "codeforafrica" and "codefortanzania" for example
-* These tags should be returned when a user is adding a project/repository. I think now the organization tags are "generated" every time (probably GH has topic-tags only on repository, not organization)
-* It would be nice to show how many projects (and in which status) the Organization has
-* The user should be able to search organizations on many criteria (no need to qualify the criteria) like location or purpose (for example, Jersey or Food or both)
+*** Individual Contributor
 * From the list of organizations returned by the search (or scrolling through the initial list) the user can click on a specific organization
 * Clicking on an organization should go to the link provided by the organization. and it shows the civictech projects (summary?) belonging to this organization sort by ...
 * A project can belong to more than one organization
 
-Organization table should have a field for topic_tag (the open-okland vs openokland, the value that the organization uses in its github repository)
 
 and below, github search all repositories that have the topic_tag (openokland) 
 
