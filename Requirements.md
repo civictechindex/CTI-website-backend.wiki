@@ -56,9 +56,19 @@ Post MVP, we'll need an `API` to return the items (the most popular searches [or
 * Clicking the links (provided when creating an Organization in CTI database) will open the respective external pages (home or github typically).
 * The right side box will show all the repositories not in the organization Github page but that use the organization topic tag (the "name"?)
   * Clicking one of these URL will open the specified repository
-* All the Organization Github projects (loaded upon landing on the page) will be shown in the page (with pagination if necessary) with the detailed information (number of issues, project description, URL, topics etc.)
+* All the Organization Github projects (loaded upon landing on the page) will be shown in the page (with pagination if necessary) with the [detailed information[(project) (number of issues, project description, URL, topics etc.)
 * Can a project belong to more than one organization?
 
+<a name=project></a>
+### Project Card
+This portion of a page is shown within the [Contributor](#contributor) page or as result of [search for a project](#search-project) and it displays the details of one project/repository.
+* All the data is retrieved from Github via a call to Github API ...
+* Display a link to the Github repository
+* Affiliation topic tags are the one typically of the organization parent/owner of the project/repository 
+* Project Language (English, Spanish or others ... don't seem to be available from Github); Should we remove it?
+* Programming Language(s) is usually determined by Github, but there can be no-coding repository (just documentation); Question: display or not the label?
+* If there is no location returned from Github, don't display even the label
+* Topic Tags are the one that identify the issue(s) that the project aim at addressing
 
 <a name=tag-generator></a>
 ### Tag Generator
