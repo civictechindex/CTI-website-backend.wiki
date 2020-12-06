@@ -84,7 +84,7 @@ The set of pages of this feature starts with a question on whether the project t
 * The search goes to Github to retrieve the repository
 * If the repository is not found an error message should be displayed on the same page
 * If the repository is found, the page shows the topic tags retrieved from Github (?) and a radio button asking if the user wants to add more topic tags
-* The system should also display automatically generated tags regarding the "affiliation" like "code-for-america", "code-for-africa", etc...
+* The system should also display automatically generated tags regarding the "affiliation" like "code-for-all", "code-for-africa", etc...
 * If the user selects "Yes"
   * The system suggests some topic tags (based on the words in the repository name and/or something else?). A light action click allow to add one tag and the user can add multiple just simply typing (no typeahead?)
   * The system will show a button "Generate Tags" which will go to the next step (below) or keep adding tags. There are also buttons to reset the tags or reset the form.
