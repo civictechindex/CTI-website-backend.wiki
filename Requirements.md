@@ -61,7 +61,7 @@ Post MVP, we'll need an `API` to return the items (the most popular searches [or
 
 <a name=project></a>
 ### Project Card
-This portion of a page is shown within the [Contributor](#contributor) page or as result of [search for a project](#search-project) and it displays the details of one project/repository.
+This portion of a page is shown within the [Contributor](#contributor) page or as result of [search for projects](#search-projects) and it displays the details of one project/repository.
 * All the data is retrieved from Github via a call to Github API ...
 * Display a link to the Github repository
 * Affiliation topic tags are the one typically of the organization parent/owner of the project/repository 
@@ -93,6 +93,7 @@ The user should be able to modify or delete the custom tags later on.
 
 [Technical Design](../wiki/Technical-Design#tag-generator)
 
+<a name=search-projects></a>
 ### Search Projects
 Search in Github or our database?
 
