@@ -112,7 +112,9 @@ The user should be able to modify or delete the custom tags later on.
 
 <a name=search-projects></a>
 ### Search Projects
-Search in Github or our database?
+Search in Github for all the project with civictechindex topic (automatically added by the system) and additional search terms (in "AND") that the user enters.
+<br>
+This page can also be reached from the "Trending Topics" (clicking one topic).
 
 1. In the search box the user can type anything they want to search by. From location, to spoken language, from programming language to area of concern or issue.
 2. The system will return the list of projects that match at least one search keyword. The search keywords are interpreted in OR (as opposed to AND). The list of projects should be sorted by ...
@@ -121,6 +123,9 @@ Search in Github or our database?
 > The refining of the result is performed in the front-end (or back-end?)
 
 4. Clicking on the project URL (or icon or square) should open the project git repository page.
+
+Search filters:
+Programming languages: From projects returned from GH
 
 Github has various API like
 <br>
