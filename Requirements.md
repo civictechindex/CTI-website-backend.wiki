@@ -2,6 +2,18 @@ These requirements are still been discussed.
 
 We can divide the requirements in MVP and Post-MVP or other priority approach.
 
+* [Landing Page](#landing)
+* [Home Page](#home)
+* [About Page](#about)
+* [FAQ](#faq)
+* [Contributors](#contributors)
+* [Contributor](#contributor)
+* [Project](#project)
+* [Search Projects](#search-projects)
+* [Tag Generator](#tag-generator)
+* [Collaboration](#collaboration)
+
+<a name=landing></a>
 ### Landing Page
 * This is temporary until the site is live
 * A user can enter their email and send it to the `API/subscribe` endpoint 
@@ -9,6 +21,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 * The "want to join the CTI" button goes to https://www.hackforla.org/projects/civic-tech-index
 * Social media icons go to the "social media" page
 
+<a name=home></a>
 ### Home Page
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
@@ -18,6 +31,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 For MVP, the list is manually created in the UI. 
 Post MVP, we'll need an `API` to return the items (the most popular searches [or topics?])
 
+<a name=about></a>
 ### About
 * Shows a video with an overview of CTI tools
 * <b>Tag Your Project</b> goes to [Tag Generator](#tag-generator)
@@ -137,6 +151,7 @@ https://api.github.com/search/labels?repository_id=64778136&q=bug+defect+enhance
 
 More sophisticated Github queries are available
 
+<a name=collaboration></a>
 ### Radical Collaboration (Support Us?)
 This is a set of pages
 * <b>How to do it:</b> I don't see a screenshot
