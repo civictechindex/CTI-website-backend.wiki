@@ -23,7 +23,6 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 
 <a name=home></a>
 ### Home Page
-<img src="images/Screenshot-home.png">
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
 * For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributor))
@@ -31,6 +30,11 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 * <b>Trending Topics</b>
 For MVP, the list is manually created in the UI. 
 Post MVP, we'll need an `API` to return the items (the most popular searches [or topics?])
+<br>
+![iii](https://github.com/civictechindex/CTI-website-backend/wiki/images/Screenshot-home.png)
+<br>
+<img src="images/Screenshot-home.png">
+<br>
 
 <a name=about></a>
 ### About
