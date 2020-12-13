@@ -23,10 +23,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 
 <a name=home></a>
 ### Home Page
-
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FEFoSuj1b9G4aZ7bN8OX8tf%2FCivicTechIndex-Master-Design-File-3.8.20%3Fnode-id%3D3765%253A15048" allowfullscreen></iframe>
-
-![](https://drive.google.com/file/d/1FWodu1FayV1WfrRTDfA77T4Zl-vj4tdF/view?usp=sharing)
+![screenshot](Screenshot-home.png)
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
 * For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributor))
