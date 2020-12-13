@@ -23,6 +23,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 
 <a name=home></a>
 ### Home Page
+![pic](https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex---Master-Design-File---3.8.20?node-id=3765%3A15048)
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
 * For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributor))
@@ -38,6 +39,7 @@ Post MVP, we'll need an `API` to return the items (the most popular searches [or
 
 <a name=faq></a>
 ### FAQ
+
 * Upon landing on this page, the user sees the 5 most common (accessed) answers (and their questions). The UI invokes the `API/faqs`
 * The user can search in the FAQs in the database (typeahead is not part of MVP). The UI invokes the `API/faqs/search` (endpoint to confirm)
 * Question: How does the DB search works if the user submit more than one word?
