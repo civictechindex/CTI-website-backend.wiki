@@ -39,6 +39,8 @@ Post MVP, we'll need an `API` to return the items (the most popular searches [or
 <img src="images/Screenshot-home.png">
 <br>
 
+<img src="images/home.png" width="800" />
+
 <a name=about></a>
 ### About
 * Shows a video with an overview of CTI tools
