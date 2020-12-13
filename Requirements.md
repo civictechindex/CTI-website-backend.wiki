@@ -31,6 +31,9 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 For MVP, the list is manually created in the UI. 
 Post MVP, we'll need an `API` to return the items (the most popular searches [or topics?])
 <br>
+
+![test](https://github.com/civictechindex/CTI-website-backend/wiki/images/Screenshot-home.png)
+
 ![iii](https://github.com/civictechindex/CTI-website-backend/wiki/images/Screenshot-home.png)
 <br>
 <img src="images/Screenshot-home.png">
