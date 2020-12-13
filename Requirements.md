@@ -23,7 +23,7 @@ We can divide the requirements in MVP and Post-MVP or other priority approach.
 
 <a name=home></a>
 ### Home Page
-![screenshot](Screenshot-home.png)
+[[images/Screenshot-home.png]]
 * <b>Learn Mode</b> goes to the "About" page
 * <b>See how the civic tech index is used by:</b>
 * For MVP, the list of organization logos is built only in UI, they are the most significant (by which criteria?) organizations in CTI (?). Clicking will go to the organization projects page (the [Contributor](#contributor))
